@@ -221,7 +221,7 @@ const Footer = ({ categoryLinks = [] }) => {
                 <div className="mt-6 flex flex-col gap-1.5 border-t border-white/10 pt-5 text-[0.8rem] sm:mt-8 sm:gap-2 sm:pt-6 tracking-normal text-white/40 sm:flex-row sm:items-center sm:justify-between">
                     <p>© {new Date().getFullYear()} Horticultural Development Centre. All rights reserved.</p>
                     <p>
-                        Created, designed &amp; developed by{' '}
+                        Thoughtfully Conceptualised &amp; Engineered by{' '}
                         <Link
                             href="https://www.instagram.com/intrfaze.lab/"
                             target="_blank"

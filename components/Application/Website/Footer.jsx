@@ -221,14 +221,14 @@ const Footer = ({ categoryLinks = [] }) => {
                 <div className="mt-6 flex flex-col gap-1.5 border-t border-white/10 pt-5 text-[0.8rem] sm:mt-8 sm:gap-2 sm:pt-6 tracking-normal text-white/40 sm:flex-row sm:items-center sm:justify-between">
                     <p>© {new Date().getFullYear()} Horticultural Development Centre. All rights reserved.</p>
                     <p>
-                        Crafted by{' '}
+                        Created, designed &amp; developed by{' '}
                         <Link
-                            href="https://www.instagram.com/bluemoon.creatives/"
+                            href="https://www.instagram.com/intrfaze.lab/"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="text-white/70 underline decoration-white/25 underline-offset-2 transition-colors duration-200 hover:text-[var(--brand-lime)]"
                         >
-                            Blue Moon Creatives
+                            Intrfaze (@intrfaze.lab)
                         </Link>
                     </p>
                 </div>
